@@ -141,3 +141,128 @@ video {
     width: 100%;
   }
 }
+
+
+/* Style for the div */
+#positions {
+  background-color: lightblue;
+  color: darkblue;
+  text-align: center;
+  font-size: 24px;
+  padding: 10px;
+  border: 2px solid navy;
+}
+
+/* Style for all h1 tags */
+h1 {
+  color: green;
+  font-family: Arial, sans-serif;
+  margin-left: 20px;
+}
+
+/* Add different colors for each table heading */
+h1:nth-of-type(1) { color: red; }
+h1:nth-of-type(2) { color: orange; }
+h1:nth-of-type(3) { color: blue; }
+h1:nth-of-type(4) { color: purple; }
+h1:nth-of-type(5) { color: brown; }
+
+
+
+/* Element Selector */
+p {
+  color: darkblue;
+  font-size: 18px;
+}
+
+/* ID Selector */
+#unique {
+  background-color: yellow;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Class Selector */
+.highlight {
+  color: green;
+  font-style: italic;
+}
+
+/* Descendant Selector */
+div span {
+  color: red;
+  text-decoration: underline;
+}
+
+/* Grouping Selector */
+h1, ul {
+  text-align: center;
+  color: purple;
+}
+
+/* Pseudo-class Selector */
+li:first-child {
+  color: orange;
+  font-weight: bold;
+}
+li:last-child {
+  color: brown;
+}
+
+/* Attribute Selector */
+a[href] {
+  color: blue;
+  text-decoration: none;
+}
+
+
+
+
+/* Container styling */
+#Z-index {
+  position: relative;
+  width: 400px;
+  height: 250px;
+  border: 2px solid black;
+  margin: 20px auto;
+  padding: 10px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+/* Common box styling */
+.box {
+  position: absolute; /* Required for z-index to work */
+  width: 150px;
+  height: 100px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  opacity: 0.9;
+}
+
+/* Individual boxes */
+.red {
+  background-color: red;
+  top: 50px;
+  left: 50px;
+  z-index: 1;
+}
+
+.blue {
+  background-color: blue;
+  top: 80px;
+  left: 90px;
+  z-index: 2;
+}
+
+.green {
+  background-color: green;
+  top: 110px;
+  left: 130px;
+  z-index: 3;
+}
